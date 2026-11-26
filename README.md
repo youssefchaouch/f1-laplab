@@ -332,11 +332,3 @@ The `network`-marked FastF1 integration test is excluded from the offline test
 command. Run it only when the required cached data or external access is
 available and explicitly intended.
 
-## Future possibilities
-
-Possible follow-up work includes a reproducible manifest for acquired sessions,
-more cross-session quality checks, published leave-one-weekend-out results on a
-documented set of real races, and richer prior-only features (tyre age,
-compound, track status). These are not implemented. Any future model must
-preserve the current feature/label separation and use evaluation splits that
-keep race weekends independent.
